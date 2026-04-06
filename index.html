@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crumble & Co. Bakery | Premium Taste</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Crumble & Co.</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">Tentang Kami</a>
+            <a href="#produk">Menu</a>
+            <a href="#kontak">Kontak</a>
+        </nav>
+        <div class="icons">
+            <span onclick="toggleSearch()" title="Cari">🔍</span>
+            <span onclick="toggleCart()" title="Keranjang">🛒</span>
+        </div>
+    </header>
+
+    <div id="searchBox" class="search-box">
+        <input type="text" id="searchInput" placeholder="Cari roti favoritmu...">
+        <button onclick="cariProduk()">Cari</button>
+        <button onclick="closeSearch()">Tutup</button>
+    </div>
+
+    <div id="cartBox" class="cart-box">
+        <h3>Keranjang Belanja</h3>
+        <p id="cartText">Keranjang masih kosong</p>
+        <button onclick="closeCart()">Tutup</button>
+    </div>
+
+    <section class="hero" id="home">
+        <h1>Freshly Baked Daily</h1>
+        <p>Kelezatan roti premium dengan bahan organik, dipanggang hangat setiap pagi khusus untukmu.</p>
+        <button onclick="scrollKeMenu()">Lihat Menu</button>
+    </section>
+
+    <section class="about" id="about">
+        <h2>Tentang Crumble & Co.</h2>
+        <p>Kami adalah toko roti yang mengutamakan kualitas. Setiap produk dibuat tanpa pengawet untuk menjaga kesehatan Anda.</p>
+        <p>Kunjungi gerai kami untuk merasakan tekstur roti yang lembut dan aroma yang menggugah selera.</p>
+    </section>
+
+    <section class="upload-section" id="upload">
+        <h2>Input Menu Baru</h2>
+        <div class="upload-container">
+            <p>Unggah foto produk baru Anda di sini:</p>
+            <input type="file" id="inputGambar" accept="image/*">
+            <div id="previewContainer">
+                <img id="previewImage" src="#" alt="Preview Gambar" style="display:none;" class="img-preview">
+            </div>
+        </div>
+    </section>
+    
+
+    <section class="produk" id="produk">
+        <h2>Katalog Menu Kami</h2>
+        <div class="produk-container">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=400" alt="Butter Croissant">
+                <h3>BUTTER CROISSANT</h3>
+                <p>Rp 25.000</p>
+                <button onclick="beliProduk('BUTTER CROISSANT')">Beli</button>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1585478259715-876a6a81fc08?w=400" alt="Classic Sourdough">
+                <h3>CLASSIC SOURDOUGH</h3>
+                <p>Rp 45.000</p>
+                <button onclick="beliProduk('CLASSIC SOURDOUGH')">Beli</button>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1597079910443-60c43fc4f729?w=400" alt="French Baguette">
+                <h3>FRENCH BAGUETTE</h3>
+                <p>Rp 18.000</p>
+                <button onclick="beliProduk('FRENCH BAGUETTE')">Beli</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="kontak" id="kontak">
+        <h2>Kontak Kami</h2>
+        <p>📍 Jl. Bakery No. 123, Yogyakarta</p>
+        <p>📧 hello@crumblebakery.com</p>
+        <p>📞 0812-3456-7890</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Crumble & Co. Bakery - Vania Azharia Putri</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
