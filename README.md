@@ -1,0 +1,1 @@
+Website toko roti lezat menampilkan informasi tentang berbagai aneka roti dan kue yang diproduksi dengan bahan premium setiap harinya. Mulai dari roti sobek lembut, croissant renyah, hingga kue ulang tahun kustom dengan desain modern.
